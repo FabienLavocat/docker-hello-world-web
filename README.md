@@ -36,3 +36,10 @@ The image is published on Docker Hub:
 docker pull fabienlavocat/hello-world-web
 docker run -p 8080:8080 fabienlavocat/hello-world-web
 ```
+
+## Platforms
+
+The image is multi-platform — Docker automatically pulls the right variant:
+
+- `linux/amd64`
+- `linux/arm64`
